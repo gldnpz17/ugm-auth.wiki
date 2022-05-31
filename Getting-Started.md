@@ -3,7 +3,7 @@
 ## Some Basic Terminologies
 I made up some of these terms. But it's better than nothing.
 * Identity Verification Server : It's the back end of this service you're about to use.
-* Client : Your application. We'll assume it's a web app. ([what if it isn't?](https://github.com/gldnpz17/ugm-auth-demo-app))
+* Client : Your application. We'll assume it's a web app. ([what if it isn't?](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#what-if-i-dont-want-to-build-a-web-app-what-if-i-want-to-build-a-mobile-app))
   * Client front end : The front end of your application.
   * Client back end : The back end of your application.
 
