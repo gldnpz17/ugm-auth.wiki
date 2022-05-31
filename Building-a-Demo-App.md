@@ -166,7 +166,7 @@ app.get('/', async (req, res) => {
 
 ## (Optional) handle user logout
 **Server code :**
-```
+```javascript
 app.get('/logout', (req, res) => {
   res.clearCookie('session-cookie')
   res.redirect('/login')
