@@ -17,13 +17,13 @@ The steps you'll have to handle are marked in **bold**.
 
 3. Once the user clicks "Login" the browser will send their UGM ID, password, and your application's client ID.
 4. **The browser will be redirected to the redirect URL you've provided in the registration process. An auth token will be provided in the query string.**
-5. **Send the aforementioned auth token in the query string alongside any of your cookies or other such things you use to identify your user from your front end to your back end. ([Why do this?](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#why-do-i-need-to-exchange-the-auth-token-with-an-access-token)**
+5. **Send the aforementioned auth token in the query string alongside any of your cookies or other such things you use to identify your user from your front end to your back end. ([Why do this?](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#why-do-i-need-to-exchange-the-auth-token-with-an-access-token))**
 6. **Exchange the auth token for an access token by making an HTTP request the identity verification server containing the auth token, your client ID, and your client secret. ([See what the HTTP request looks like](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#what-does-the-http-request-to-exchange-the-auth-token-with-an-access-token-look-like))**
 7. **You'll receive your access token in the HTTP response. The access token you received is only valid for a certain student. And it's actually a JSON Web Token (JWT). Decode the JWT using whatever library you prefer to get the student's information. ([What information?](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#what-information-is-actually-contained-in-the-access-token-jwt))**
 8. **Send an HTTP request to get even more information about a particular student. Include the access token for that particular student in the header. ([What does the HTTP request look like?](https://github.com/gldnpz17/ugm-auth/wiki/Getting-Started#what-does-the-http-request-to-get-a-particular-students-information-look-like))**
 9. **The identity verification server will send the details about the student you requested.**
 
-## FAQ (idk why it's called a FAQ since no one asked, but whatever.)
+## FAQ (idk why it's called a FAQ since no one asked, but whatever)
 ### Why do i need to exchange the auth token with an access token?
 You might be asking, "Why do i have to exchange the auth token with an access token? Why not use the auth token directly?" (why else would you be here?). The reason for that is security. Since the auth token is sent from the front end there's a risk that it might've been compromised. Therefore we exchange it with an access token by providing it alongside the client secret (which hopefully is stored securely in the back end).
 
