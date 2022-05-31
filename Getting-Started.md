@@ -25,7 +25,7 @@ The steps you'll have to handle are marked in **bold**.
 
 ## FAQ (idk why it's called a FAQ since no one asked, but whatever.)
 ### Why do i need to exchange the auth token with an access token?
-You might be asking, "Why do i have to exchange the auth token with an access token? Why not use the auth token directly?" (why else would you be here?). The reason for that is security. Since the auth token is sent from the front end there's a risk that it might've been compromised. Therefore we exchange it with an access token by providing the client secret (which hopefully is stored securely in the back end).
+You might be asking, "Why do i have to exchange the auth token with an access token? Why not use the auth token directly?" (why else would you be here?). The reason for that is security. Since the auth token is sent from the front end there's a risk that it might've been compromised. Therefore we exchange it with an access token by providing it alongside the client secret (which hopefully is stored securely in the back end).
 
 ### What does the HTTP request to exchange the auth token with an access token look like?
 #### Request
